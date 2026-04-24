@@ -1,0 +1,22 @@
+{
+  "name": "date",
+  "version": "3.0.4.0",
+  "schemaVersion": 2,
+  "kind": "StaticLib",
+  "description": "TODO: one-line description of date",
+  "dependencies": {},
+  "build": {
+    "system": "cmake",
+    "configs": [
+      "Debug",
+      "Release",
+      "RelWithDebInfo",
+      "MinSizeRel"
+    ],
+    "configure": [
+      "-DBUILD_TZ_LIB=ON",
+      "-DUSE_SYSTEM_TZ_DB=OFF"
+    ],
+    "installDir": "install"
+  }
+}
