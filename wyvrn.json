@@ -3,8 +3,10 @@
   "version": "3.0.4.0",
   "schemaVersion": 2,
   "kind": "StaticLib",
-  "description": "TODO: one-line description of date",
-  "dependencies": {},
+  "description": "Howard Hinnant's date and timezone library",
+  "dependencies": {
+    "curl": "^8.19.0.0"
+  },
   "build": {
     "system": "cmake",
     "configs": [
@@ -15,7 +17,11 @@
     ],
     "configure": [
       "-DBUILD_TZ_LIB=ON",
-      "-DUSE_SYSTEM_TZ_DB=OFF"
+      "-DUSE_SYSTEM_TZ_DB=OFF",
+      "-DMANUAL_TZ_DB=OFF",
+      "-DCMAKE_DEBUG_POSTFIX=d",
+      "-DCMAKE_RELWITHDEBINFO_POSTFIX=rd",
+      "-DCMAKE_MINSIZEREL_POSTFIX=msr"
     ],
     "installDir": "install"
   }
